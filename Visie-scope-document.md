@@ -3,7 +3,7 @@ De organizatie galaxy burger is een burger restaurant welke ongeveer 1 jaar oud 
 ze zijn hard gegroeid en hebben op een avond ongeveer 7 medewerkers op de vloer.
 Ze zijn met niks begonnen en hebben nog geen It systeem en zijn nu er aan toe om hier in te investeren.
 
-## rollen
+## Rollen
 In de organizatie heb je onderscheid in verschillende rollen. De barman, de kok, de kelner en de eigenaar/leidinggevende.
 
 de barman krijgt een order en maakt de dranken klaar
