@@ -40,7 +40,7 @@ Zei hebben dezelfde wens voor de gebruikte ingredienten/dranken.
 Echter voor nu willen zij eerst stappen maken om het werk van de kelner efficienter te maken versimpelen en de administratie last te verminderen hier uit volgen de volgende eisen van een volledig product.
 
 ## Functionele eisen
-1. De kelner kan bestelde gerechten en dranken kan invoeren per tafel en dat de barman en de kok dit kunnen uitlezen.
+1. De kelner kan bestelde gerechten en dranken invoeren per tafel.
 2. De kelner kan bestellingen verwijderen/wijzigen om invoer fouten te herstellen.
 3. De kelner kan het bestel/lever proces zien per tafel.
 4. De kok en barman/barvrouw kunnen de bestelde gerechten zien.
