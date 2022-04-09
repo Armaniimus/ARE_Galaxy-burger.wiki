@@ -21,9 +21,8 @@ Na het eten vraagt de klant om de rekening.
 Nu worden door de kelner alle bestellingen in de kassa ingevoerd en wordt de bon gemaakt en na de klant gebracht 
 Hierna rekend de klant af en verlaat hij/zei het restaurant.
 
-Aan het eind van de dag wordt de dag omzet geteld en in excel ingevoerd ook wordt de af te dragen btw uitgerekend.
-Ook wordt de vooraad van voedsel en van de dranken geteld.
-Hierna wordt bijbesteld waarnodig.
+Aan het eind van de dag wordt de dag omzet geteld. Daarna wordt dit in excel ingevoerd en wordt de af te dragen btw uitgerekend.
+Als laatst wordt de vooraad van voedsel en van de dranken geteld en wordt bijbesteld waarnodig.
 
 # Aanleiding/kwestie
 In de huidige situatie blijkt er redelijk veel tijd te zitten aan het heen en weer lopen voor het opvragen van een bestelling. Daardoor is de wens ontstaan om dit via een mobiel apparaat aan de keuken en barman/barvrouw door te geven en hierdoor efficienter te kunnen werken.
