@@ -50,7 +50,6 @@ Echter voor nu willen zij eerst stappen maken om het werk van de kelner efficien
 6. Deze bon willen zij daarna kunnen markeren als betaald.
 7. Ook moet er een overzicht uitgedraait kunnen worden per dag voor de administratie gebaseerd op de betaalde bonnen die dag.
 
-## 
-Niet functionele eisen
+## Niet functionele eisen
 1. Het systeem moet live zijn dus als de kelner zijn bestelling heeft ingevoerd en verzonden moeten de kok en de barman dit gelijk kunnen zien
 2. Vanwegen de potentie om enorm veel bestellingen te zien is gevraagd om iets te verzinnen waardoor het systeem makkelijk begrijpbaar blijft als het in gebruik is.
