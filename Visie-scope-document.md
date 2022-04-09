@@ -8,9 +8,9 @@ Zij willen daarom graag investeren in efficientie van de huidige processen doorm
 In de organizatie heb je onderscheid in verschillende rollen. De barman/barvrouw, de kok, de kelner en de eigenaar/leidinggevende.
 
 * De barman/barvrouw krijgt een order en maakt de dranken klaar.
-* De kok krijgt een order en maakt het voedsel.
+* De kok krijgt een order en maakt gerechten klaar.
 * De kelner neemt bestellingen op brengt het eten en drinken en rekend bestellingen af.
-* De eigenaar acteerd als kelner. En hij doet alle benodigde administratie voor de belastingdienst en de inkoop van ingredienten, dranken en de overige benodigde middelen. Tevens acteerd hij als probleem oplosser als er een incident plaatsvind op de werkvloer.
+* De eigenaar doet alle benodigde administratie voor de belastingdienst en de inkoop van ingredienten, dranken en de overige benodigde middelen. Tevens acteerd hij als probleem oplosser als er een incident plaatsvind op de werkvloer. Daarnaast voert hij ook de taken uit die bij de kelner horen.
 
 ## Huidige werk processen
 Als een klant bij dit restaurant komt dan kan de klant aan een tafel gaan zitten waar hij/zij wilt en komt de kelner vragen wat de klant wilt eten en of drinken.
